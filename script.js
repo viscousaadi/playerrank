@@ -75,7 +75,7 @@ function onclickfunc(players) {
                 console.log(playername);
                 playerchooser.append(playername);
                 // console.log(playername.id);
-                },100*(i));
+                },1000*(i));
                 
                 
             }
