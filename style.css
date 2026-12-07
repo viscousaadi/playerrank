@@ -1,0 +1,168 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+/* body{
+    background-image: linear-gradient(45deg, #93a5cf 0%, #e4efe9 100%); 
+    background-image: url(loki.jpg);
+    height: 100vh;}
+ */
+body {
+    height: 100vh;
+    position: relative;
+    isolation: isolate;
+}
+
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    background-image: url("loki.jpg");
+    background-size: cover;
+    background-position: center;
+    filter: blur(5px);
+    z-index: -1;
+}
+
+.header{
+    width: 100%;
+    /* Edit this gradient: https://www.css-gradient.com/?blobs=071537@18,18;07127d@82,18;070947@82,82;142597@18,82&base=071537&gt=m&from=css */
+    /* background: #071537;
+    background: radial-gradient(at 18% 18%, #071537, transparent 70%), radial-gradient(at 82% 18%, #07127d, transparent 70%), radial-gradient(at 82% 82%, #070947, transparent 70%), radial-gradient(at 18% 82%, #142597, transparent 70%), #071537; */
+    background: linear-gradient(to right,#85714c,#07060e,);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.header h1{
+    color: white;
+    padding: 6px;
+    border: solid white 1px;
+    border-radius: 2px;
+    margin: 10px;
+}
+
+.inputcontainer{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* min-height: 100%; */
+    margin: 10vh;
+    
+    /* display: none; */
+}
+.inputcontainer.display{
+    display:none;
+}
+.input{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(159deg, #000000 0%, #004225 100%);
+    /* background-image: url(night4.jpg); */
+    border-radius: 10px;
+
+}
+.input h3{
+    color: white;
+    margin: 4px;
+}
+.input div{
+    display: flex;
+}
+.options{
+    /* Edit this gradient: https://www.css-gradient.com/?colors=a402d6,f93ba4&from=css */
+    background: #a402d6;
+    background: linear-gradient(315deg, #a402d6 0%, #f93ba4 100%);
+    margin: 20px 30px 20px 30px;
+    padding: 30px;
+    border-radius: 5px;
+    font-size: 20px;
+    font-weight: 700;
+    color: white;
+    cursor: pointer;
+}
+
+
+
+
+.namechooser{
+    display: flex;
+    flex-direction: column;
+    width: 35vh;
+    padding: 30px;
+    /* Edit this gradient: https://www.css-gradient.com/?colors=2d0140,7209b7,f72585,2d0140&gt=c&gd=dcr&from=css */
+    background: #2D0140;
+    background: conic-gradient(from 90deg, #2D0140 0%, #7209B7 33%, #F72585 67%, #2D0140 100%);
+    border-radius: 10px;
+    color: white;
+    border: solid 1px black;
+    /* outline: #000000; */
+}
+.namechooser input{
+    margin: 6px;
+    padding: 6px;
+    border-radius: 4px;
+    outline: none;
+    text-decoration: none;
+    border: none;
+    height: 30px;
+    font-size:medium;
+}
+.namechooser button{
+    height: 30px;
+    border-radius: 4px;
+    font-weight: bold;
+}
+.namechoosercontainer{
+    /* display: flex; */
+    /* align-items: center; */
+    
+
+    display: none;
+    /* width: 100%; */
+}
+.namechoosercontainer.display{
+    margin-top: 20vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.playerchoosercontainer{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 30vh 10vh 10vh 10vh;
+}
+.playerchooser{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    /* background: linear-gradient(159deg, #1c2d1b 0%,#add854  100%); */
+    background-color: black;
+    background-image: url(night.avif);
+    width: 50vh;
+    border-radius: 10px;
+    /* padding: 4vh; */
+    /* padding: 10px; */
+    
+    
+}
+.rankers{
+    background: linear-gradient(180deg, #FFFFFF 0%, #FBF0EC 100%);
+
+    border-radius: 10px;
+    color:black;
+    word-spacing: 1px;
+    letter-spacing: .8px;
+    font-weight: 900;
+    /* font-family:Copperplate,fantasy; */
+    margin: 10px;
+    padding: 10px;
+    width: 40vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
