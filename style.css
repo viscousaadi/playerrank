@@ -90,6 +90,8 @@ body::before {
 .namechooser{
     display: flex;
     flex-direction: column;
+    text-align: center;
+    justify-content: center;
     width: 35vh;
     padding: 30px;
     /* Edit this gradient: https://www.css-gradient.com/?colors=2d0140,7209b7,f72585,2d0140&gt=c&gd=dcr&from=css */
@@ -111,13 +113,16 @@ body::before {
     font-size:medium;
 }
 .namechooser button{
-    height: 30px;
+    height: 40px;
+    margin: 5px;
+    /* width: 20vh; */
     border-radius: 4px;
     font-weight: bold;
+    
 }
 .namechoosercontainer{
-    /* display: flex; */
-    /* align-items: center; */
+    /* display: flex;  */
+    /* /* align-items: center; */
     
 
     display: none;
